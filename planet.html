@@ -1,0 +1,215 @@
+<!DOCTYPE html> 
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tata Surya | Space Explorer</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/planet.css">
+  </head>
+  <body>
+    <div class="stars" id="stars" aria-hidden="true"></div>
+
+    <div class="page">
+
+      <hedaer class="header">
+        <a href="index.html" class="back">
+          <svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12H3M10 5l-7 7 7 7"/>
+          </svg>
+          Kembali
+        </a>
+      </hedaer>
+
+      <main class="planet_stage" id="planet_stage">
+
+        <!--Matahari-->
+        <article class="planet" id="planet-matahari" data-planet="matahari">
+          <div class="planet_visual">
+            <img src="assets/matahari.png" alt="" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Matahari</h1>
+            <p class="planet_badge">Si Bintang Super Panas</p>
+            <p class="planet_desc">Matahari itu bintang yang paling panas sekali! Cajayanya membuat bumi terang dan hangat.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/panas.png" alt=""><span>Sangat Panas</span> </li>
+              <li class="planet_fact"><img src="assets/raksasa.png" alt=""><span>Bintang Raksasa</span></li>
+              <li class="planet_fact"><img src="assets/bumi.png" alt=""><span>Penghangat Bumi</span> </li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Merkurius-->
+        <articla class="planet" id="planet_merkurius" data-planet="merkurius" hidden>
+          <div class="planet_visual">
+            <img src="assets/merkurius.png" alt="" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Merkurius</h1>
+            <p class="planet_badge">Si Planet Terkecil</p>
+            <p class="planet_desc">Merkurius adalah planet terkecil di tata surya dan letaknya dekat dengan Matahari</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/terkecil.png" alt=""><span>Planet Terkecil</span></li>
+              <li class="planet_fact"><img src="assets/dekat.png" alt=""><span>Dekat Matahari</span></li>
+              <li class="planet_fact"><img src="assets/merkurius.png" alt=""><span>Tanpa Bulan</span></li>
+            </ul>
+          </div>
+        </articla>
+
+        <!--Venus-->
+        <article class="planet" id="planet_venus" data-planet="venus" hidden>
+          <div class="planet_visual">
+            <img src="assets/venus.png" alt="" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Venus</h1>
+            <p class="planet_badge">Si Planet Paling Terang</p>
+            <p class="planet_desc">Venus adalah planet paling terang di langit! Ukurannya mirip dengan bumi tapi udaranya panas.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/kembar.png" alt=""><span>Kembaran Bumi</span></li>
+              <li class="planet_fact"><img src="assets/terang.png" alt=""><span>Sangat Terang</span></li>
+              <li class="planet_fact"><img src="assets/panas.png" alt=""><span>Planet Terpanas</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Bumi-->
+        <article class="planet" id="planet_bumi" data-planet="bumi" hidden>
+          <div class="planet_visual">
+            <img src="assets/bumi.png" alt="" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Bumi</h1>
+            <p class="planet_badge">Si Planet Hijau Biru</p>
+            <p class="planet_desc">Bumi adalah satu - satunya planet yang menjadi rumah bagi manusia, hewan, dan tumbuhan.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/rumah.png" alt=""><span>Rumah Kita</span></li>
+              <li class="planet_fact"><img src="assets/air.png" alt=""><span>Banyak Air</span></li>
+              <li class="planet_fact"><img src="assets/bulan.png" alt=""><span>Punya Bulan</span></li>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Mars-->
+        <article class="planet" id="planet_mars" data-planet="mars" hidden>
+          <div class="planet_visual">
+            <img src="assets/mars.png" class="planet_images">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Mars</h1>
+            <p class="planet_badge">Si Planet Merah</p>
+            <p class="planet_desc">Mars adalah tetangga Bumi yang tanahnya berwarna merah! Udara di planet ini dingin dan penuh debu.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/merah.png" alt=""><span>Planet Merah</span></li>
+              <li class="planet_fact"><img src="assets/gunung.png" alt=""><span>Gunung Tertinggi</span></li>
+              <li class="planet_fact"><img src="assets/robot.png" alt=""><span>Banyak Robot</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Jupiter-->
+        <article class="planet" id="planet_jupiter" data-planet="jupiter" hidden>
+          <div class="planet_visual">
+            <img src="assets/jupiter.png" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Jupiter</h1>
+            <p class="planet_badge">Si Planet Raksasa</p>
+            <p class="planet_desc">Jupiter besar sekali! Bumi kita kecil kalau dekat Jupiter.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/besar.png" alt=""><span>Paling Besar</span></li>
+              <li class="planet_fact"><img src="assets/jupiterangin.png" alt=""><span>Pusaran Merah</span></li>
+              <li class="planet_fact"><img src="assets/banyak.png" alt=""><span>Banyak Bulan</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Saturnus-->
+        <article class="planet" id="planet_saturnus" data-planet="saturnus" hidden>
+          <div class="planet_visual">
+            <img src="assets/saturnus.png" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Saturnus</h1>
+            <p class="planet_badge">Si Planet Bercincin</p>
+            <p class="planet_desc">Saturnus adalah planet raksasa yang memiliki cicin cantik dari es dan debu.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/cincin.png" alt=""><span>Cincin Cantik</span></li>
+              <li class="planet_fact"><img src="assets/awan.png" alt=""><span>Awan Segi Enam</span></li>
+              <li class="planet_fact">
+              <img src="assets/ratusan.png" alt=""><span>Ratusan Bulan</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Uranus-->
+        <article class="planet" id="planet_uranus" data-planet="uranus" hidden>
+          <div class="planet_visual">
+            <img src="assets/uranus.png" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Uranus</h1>
+            <p class="planet_badge">Si Raksasa Es</p>
+            <p class="planet_desc">Uranus adalah planet paling dingin di tata surya! Ia suka berputar miring ke samping.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/uranus.png" alt=""><span>Berputar Miring</span></li>
+              <li class="planet_fact"><img src="assets/dingin.png" alt=""><span>Sangat Dingin</span></li>
+              <li class="planet_fact"><img src="assets/uranus.png" alt=""><span>Cincin Tipis</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Neptunus-->
+        <article class="planet" id="planet_neptunus" data-planet="neptunus" hidden>
+          <div class="planet_visual">
+            <img src="assets/neptunus.png" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Neptunus</h1>
+            <p class="planet_badge">Si Planet Paling Jauh</p>
+            <p class="planet_desc">Neptunus adalah planet biru tua yang letaknya paling jauh.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact">
+              <img src="assets/jauh.png" alt=""><span>Paling Jauh</span></li>
+              <li class="planet_fact"><img src="assets/badai.png" alt=""><span>Badai Raksasa</span></li>
+              <li class="planet_fact"><img src="assets/angin.png" alt=""><span>Angin Kencang</span></li>
+            </ul>
+          </div>
+        </article>
+
+      </main>
+
+      <!--button-->
+      <nav class="planet_nav" aria-label="Pilih planet">
+        <p class="planet_hint">Ketuk planet untuk berkelana!</p>
+        <ul class="planet_tabs">
+          <li><button type="button" class="planet_tab is-active" data-planet="matahari" aria-pressed="true"><img src="assets/matahari.png" alt=""><span>Matahari</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="merkurius" aria-pressed="false"><img src="assets/merkurius.png" alt=""><span>Merkurius</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="venus" aria-pressed="false"><img src="assets/venus.png" alt=""><span>Venus</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="bumi" aria-pressed="false"><img src="assets/bumi.png" alt=""><span>Bumi</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="mars" aria-pressed="false"><img src="assets/mars.png" alt=""><span>Mars</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="jupiter" aria-pressed="false"><img src="assets/jupiter.png" alt=""><span>Jupiter</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="saturnus" aria-pressed="false"><img src="assets/saturnus.png" alt=""><span>Saturnus</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="uranus" aria-pressed="false"><img src="assets/uranus.png" alt=""><span>Uranus</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="neptunus" aria-pressed="false"><img src="assets/neptunus.png" alt=""><span>Neptunus</span></button></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/planet.js"></script>    
+  </body>
+</html>

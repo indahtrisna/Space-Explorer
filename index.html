@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Space Explorer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <!-- Bintang-bintang kecil untuk background -->
+    <div class="stars" id="stars" aria-hidden="true"></div>
+
+    <div class="page">
+
+      <!-- header -->
+      <header class="header">
+        <a href="index.html" class="brand">
+          <img src="assets/logo.png" alt="Logo Space Explorer" class="brand_logo">
+          <span class="brand_name">Space Explorer</span>
+        </a>
+
+        <nav class="nav" aria-label="Navigasi utama">
+          <a href="index.html" class="nav_link is-active">Beranda</a>
+          <a href="tata-surya.html" class="nav_link">Tata Surya</a>
+        </nav>
+      </header>
+
+      <!-- hero/maskot -->
+      <main class="hero">
+        <img src="assets/astronot.png" alt="Astronot menggapai bintang" class="hero_astronaut">
+
+        <div class="hero_content">
+          <h1 class="hero_title">Space<br>Explorer</h1>
+          <p class="hero_subtitle">Ayo Berpetualang Menjelajahi Luar Angkasa!</p>
+          <a href="tata-surya.html" class="btn" id="btn-start">Mulai Jelajahi</a>
+        </div>
+
+        <img src="assets/bumi.png" alt="Planet Bumi" class="hero_earth">
+      </main>
+
+      <!--kartu menu -->
+      <section class="menu" id="menu" aria-label="Menu jelajah">
+        <a href="planet.html" class="card">
+          <img src="assets/matahari.png" alt="" class="card_icon">
+          <span class="card_title">Tata Surya</span>
+          <svg class="card_arrow" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12h18M14 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="bumi.html" class="card">
+          <img src="assets/bumi.png" alt="" class="card_icon">
+          <span class="card_title">Bumi</span>
+          <svg class="card_arrow" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12h18M14 5l7 7-7 7"/>
+          </svg>
+        </a>
+
+        <a href="benda-langit.html" class="card">
+          <img src="assets/satelit.png" alt="" class="card_icon">
+          <span class="card_title">Benda Langit</span>
+          <svg class="card_arrow" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12h18M14 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </section>
+
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+  </html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html> 
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Benda Langit | Space Explorer</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/benda-langit.css">
+  </head>
+  <body>
+    <div class="stars" id="stars" aria-hidden="true"></div>
+
+    <div class="page">
+
+      <header class="header">
+        <a href="index.html" class="back">
+          <svg viewBox="0 0 24 24" width="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12H3M10 5l-7 7 7 7"/>
+          </svg>
+          Kembali
+        </a>
+      </header>
+
+      <main class="planet_stage" id="planet_stage">
+
+        <!--Bulan-->
+        <article class="planet" id="benda-bulan" data-planet="bulan">
+          <div class="planet_visual">
+            <img src="assets/bulan.png" alt="" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Bulan</h1>
+            <p class="planet_badge">Tetangga Terdekat Bumi</p>
+            <p class="planet_desc">Bulan adalah satelit alami Bumi yang menerangi langit malam.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/mengelilingi.png" alt=""><span>Mengelilingi Bumi</span> </li>
+              <li class="planet_fact"><img src="assets/sabit.png" alt=""><span>Berubah Bentuk</span></li>
+              <li class="planet_fact"><img src="assets/astro.png" alt=""><span>Tanpa Gravitasi</span> </li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Asteroid-->
+        <article class="planet" id="benda-asteroid" data-planet="asteroid" hidden>
+          <div class="planet_visual">
+            <img src="assets/asteroid.png" alt="" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Asteroid</h1>
+            <p class="planet_badge">Batu Terbang di Angkasa</p>
+            <p class="planet_desc">Asteroid adalah batu - batu raksasa yang melayang mengelilingi Matahari di luar angkasa.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/astero.png" alt=""><span>Banyak Sekali</span></li>
+              <li class="planet_fact"><img src="assets/batu.png" alt=""><span>Besi dan Batu</span></li>
+              <li class="planet_fact"><img src="assets/kentang.png" alt=""><span>Mirip Kentang</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Komet-->
+        <article class="planet" id="benda-komet" data-planet="komet" hidden>
+          <div class="planet_visual">
+            <img src="assets/komet.png" alt="" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Komet</h1>
+            <p class="planet_badge">Bola Es Terbang</p>
+            <p class="planet_desc">Komet adalah bola es luar angkasa yang memiliki ekor panjang bercahaya.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/es.png" alt=""><span>Bola Es Dingin</span></li>
+              <li class="planet_fact"><img src="assets/ekor.png" alt=""><span>Berekor Panjang</span></li>
+              <li class="planet_fact"><img src="assets/cepat.png" alt=""><span>Terbang Cepat</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Meteor-->
+        <article class="planet" id="benda-meteor" data-planet="meteor" hidden>
+          <div class="planet_visual">
+            <img src="assets/meteor.png" alt="" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Meteor</h1>
+            <p class="planet_badge">Si Bintang Jatuh</p>
+            <p class="planet_desc">Meteor adalah batu langit yang menyala terang saat jatuh ke Bumi.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/jatuh.png" alt=""><span>Bintang Jatuh</span></li>
+              <li class="planet_fact"><img src="assets/api.png" alt=""><span>Menyala Seperti Api</span></li>
+              <li class="planet_fact"><img src="assets/cepat.png" alt=""><span>Melesat Cepat</span></li>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Satelit-->
+        <article class="planet" id="benda-satelit" data-planet="satelit" hidden>
+          <div class="planet_visual">
+            <img src="assets/satelit.png" class="planet_image">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Satelit</h1>
+            <p class="planet_badge">Si Pengeliling Planet</p>
+            <p class="planet_desc">Satelit adalah benda langit yang terus terbang mengelilingi planet.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/internet.png" alt=""><span>Pengirim Sinyal</span></li>
+              <li class="planet_fact"><img src="assets/manusia.png" alt=""><span>Buatan Manusia</span></li>
+              <li class="planet_fact"><img src="assets/kamera.png" alt=""><span>Punya Kamera</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <!--Galaksi-->
+        <article class="planet" id="benda-galaksi" data-planet="galaksi" hidden>
+          <div class="planet_visual">
+            <img src="assets/galaksi.png" class="planet_images">
+          </div>
+          <div class="planet_info">
+            <h1 class="planet_name">Galaksi</h1>
+            <p class="planet_badge">Rumah Bintang - Bintang</p>
+            <p class="planet_desc">Galaksi adalah kumpulan jutaan bintang, planet, dan debu berkumpul bersama di luar angkasa.</p>
+            <h2 class="planet_facts_title">Fakta Unik</h2>
+            <ul class="planet_facts">
+              <li class="planet_fact"><img src="assets/berputar.png" alt=""><span>Terus Berputar</span></li>
+              <li class="planet_fact"><img src="assets/galaksi.png" alt=""><span>Bentuk Pusaran</span></li>
+              <li class="planet_fact"><img src="assets/big.png" alt=""><span>Sangat Besar</span></li>
+            </ul>
+          </div>
+        </article>
+
+      </main>
+
+      <!--button-->
+      <nav class="planet_nav" aria-label="Pilih benda langit">
+        <p class="planet_hint">Ketuk benda langit untuk berkelana!</p>
+        <ul class="planet_tabs">
+          <li><button type="button" class="planet_tab is-active" data-planet="bulan" aria-pressed="true"><img src="assets/bulan.png" alt=""><span>Bulan</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="asteroid" aria-pressed="false"><img src="assets/asteroid.png" alt=""><span>Asteroid</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="komet" aria-pressed="false"><img src="assets/komet.png" alt=""><span>Komet</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="meteor" aria-pressed="false"><img src="assets/meteor.png" alt=""><span>Meteor</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="satelit" aria-pressed="false"><img src="assets/satelit.png" alt=""><span>Satelit</span></button></li>
+          <li><button type="button" class="planet_tab" data-planet="galaksi" aria-pressed="false"><img src="assets/galaksi.png" alt=""><span>Galaksi</span></button></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/benda-langit.js"></script>    
+  </body>
+</html>
