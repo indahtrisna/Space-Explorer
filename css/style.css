@@ -1,0 +1,264 @@
+/* Font lokal */
+@font-face {
+  font-family: "Fredoka";
+  src: url("../assets/fonts/fredoka-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fredoka One";
+  src: url("../assets/fonts/fredoka-one-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+/*Variabel warna & font*/
+:root {
+  --bg-start: #17165F;
+  --bg-end: #245A9B;
+  --nav-active: #5837BE;
+  --btn-yellow: #FFD43B;
+  --white: #ffffff;
+
+  --font-main: "Fredoka", sans-serif;
+  --font-title: "Fredoka One", "Fredoka", sans-serif;
+}
+
+/*Reset*/
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { min-height: 100%; }
+
+body {
+  font-family: var(--font-main);
+  color: var(--white);
+  background: linear-gradient(100deg, var(--bg-start) 0%, var(--bg-end) 100%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+/*Bintang dekorasi*/
+.stars { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+
+.star {
+  position: absolute;
+  background: #fff;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  opacity: .9;
+}
+
+/*Layout halaman*/
+.page {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 20px 32px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/*Header*/
+.header {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+}
+
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand_logo { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+.brand_name { font-weight: 700; font-size: 1.25rem; }
+
+.nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav_link {
+  font-weight: 700;
+  font-size: .9rem;
+  text-transform: uppercase;
+  padding: 8px 18px;
+  border-radius: 999px;
+  transition: background .2s;
+}
+
+.nav_link:hover { background: rgba(255, 255, 255, .15); }
+.nav_link.is-active { background: var(--nav-active); }
+
+/*Hero */
+.hero {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 380px;
+}
+
+.hero_content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero_title {
+  font-family: var(--font-title);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 6vw, 4.2rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hero_subtitle {
+  font-family: var(--font-main);
+  font-weight: 400;
+  font-size: .95rem;
+  margin: 10px 0 26px;
+}
+
+.btn {
+  background: var(--btn-yellow);
+  color: #1c1c1c;
+  font-family: var(--font-main);
+  font-weight: 500;
+  font-size: .95rem;
+  padding: 12px 26px;
+  border-radius: 14px;
+  transition: transform .15s, box-shadow .15s;
+}
+
+.btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, .25); }
+.btn:focus-visible,
+.nav_link:focus-visible,
+.back:focus-visible,
+.card:focus-visible { outline: 3px solid var(--btn-yellow); outline-offset: 3px; }
+
+/*astronot di kiri */
+.hero_astronaut {
+  position: absolute;
+  left: 2%;
+  top: 50%;
+  transform: translateY(-58%);
+  width: clamp(240px, 32vw, 420px);
+  animation: float 6s ease-in-out infinite;
+}
+
+/* bumi besar di kanan, terpotong tepi layar */
+.hero_earth {
+  position: absolute;
+  right: -140px;
+  top: 50%;
+  transform: translateY(-60%);
+  width: clamp(260px, 32vw, 460px);
+}
+
+/* animasi astronot */
+@keyframes float {
+  0%, 100% { transform: translateY(-58%); }
+  50% { transform: translateY(-64%); }
+}
+
+/*Kartu menu*/
+.menu {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 56px;
+  padding: 0 4px;
+  margin-top: 10px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 120px;
+  padding: 0 14px 14px;
+  border: 1.5px solid var(--white);
+  border-radius: 12px;
+  transition: background .2s, transform .2s;
+}
+
+.card:hover { background: rgba(255, 255, 255, .1); transform: translateY(-3px); }
+
+.card_icon {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+.card_icon--bumi {
+  width: 100px;
+  height: 100px;
+  top: -4px;
+}
+.card_title {
+  font-family: var(--font-main);
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card_arrow { flex-shrink: 0; }
+
+/*tombol back/kembali*/
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 24px 10px 16px;
+  background: var(--white);
+  color: var(--bg-start);
+  font-weight: 500;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .2);
+  transition: transform .2s;
+}
+.back:hover {transform: translateY(-2px); }
+
+/*Responsif*/
+@media (max-width: 900px) {
+  .menu { gap: 20px; }
+  .hero_earth { right: -70px; }
+}
+
+@media (max-width: 700px) {
+  .nav { position: static; transform: none; }
+  .header { flex-wrap: wrap; gap: 8px; }
+  .back { padding: 8px 18px 8px 12px; }
+
+  .hero {
+    flex-direction: column;
+    padding: 20px 0 10px;
+    gap: 16px;
+  }
+
+  .hero_astronaut,
+  .hero_earth { position: static; transform: none; animation: none; }
+  .hero_astronaut { width: 190px; order: 1; }
+  .hero_content { order: 2; }
+  .hero_earth { order: 3; width: 130px; align-self: flex-end; margin-right: -40px; }
+
+  .menu { grid-template-columns: 1fr; gap: 34px; margin-top: 30px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}

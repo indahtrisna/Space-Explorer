@@ -1,0 +1,83 @@
+/* pembungkus halaman tata surya */
+.solar_wrap {
+    flex: 1;
+    min-height: 0;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-top: 8px;
+    overflow-x: hidden;
+}
+
+/*semua benda langit */
+.solar{
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 160px);
+    height: calc(100dvh - 160px);
+    overflow: hidden;
+}
+
+/*garis orbit*/
+.orbits { position: absolute; inset: 0; width: 100%; height: 100%; }
+.orbits ellipse {
+    fill: none;
+    stroke: var(--white);
+    stroke-opacity: .55;
+    stroke-width: 1.2;
+    stroke-dasharray: 6 6;
+}
+
+/*judul dan subjudul tata surya */
+.solar_head{
+    position: absolute;
+    top: 2%;
+    left: 52%;
+    transform: translateX(-50%);
+    width: max-content;
+    text-align: center;
+    z-index: 2;
+}
+.solar_title{ 
+    font-family: var(--font-title);
+    font-weight: 400;
+    font-size: clamp(2rem, 4.6vw, 3.4rem);
+    line-height: 1.1;
+}
+.solar_title span { color: var(--btn-yellow);}
+.solar_subtitle{
+    font-size: clamp(.75rem, 1.3vw, 1rem);
+    margin-top: 4px;
+}
+
+/*posisi semua benda langit*/
+.body{
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: var(--w);
+    transform: translate(-50%, -50%);
+    margin: 0;
+    z-index: 1;
+}
+.body img{ width:100%; }
+.body figcaption{
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: var(--cap, -.5vw);
+    white-space: nowrap;
+    font-weight: 500;
+    font-size: clamp(1rem, 1.4vw, 1.6rem);
+    text-shadow: 0 1px 4px rgba(0, 0, 0, .45);
+}
+
+/* animasi */
+@keyframes muncul {
+  from { opacity: 0; translate: 0 14px; }
+  to   { opacity: 1; translate: 0 0; }
+}
+
+/* objek membesar sedikit saat disentuh kursor */
+.solar .body img { transition: scale .2s; }
+.solar .body:hover img { scale: 1.1; }
